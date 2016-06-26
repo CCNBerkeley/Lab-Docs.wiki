@@ -1,4 +1,4 @@
-### Welcome to the Lab-Docs wiki!
+### Welcome to the Lab-Docs Wiki!
 
 This wiki (and the docs repo) is for centralizing information about PsiTurk, Schubert, and that other computer sitting in the lab, as well as info on lab practices and creating and running experiments.
 
