@@ -1,5 +1,9 @@
 A better place for notes on commands in terminal, sql, psiturk, etc. than desktop stickies.
 
+### Custom Bash
+Command aliases and function definitions can be put in the bashrc profile (see the software and config wiki page).   
+* ```cl``` is one such function, which executes cd, clear, and ls. (use like cd)
+
 ### MySQL
 General Use:
 * ```mysql.server start``` will start the server from the terminal.
