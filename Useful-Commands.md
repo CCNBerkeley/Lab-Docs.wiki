@@ -16,7 +16,7 @@ Server login and interactive use:
 * ```show tables;``` lists tables belonging to a database
 * ```create table [new table name] like [extant table name];``` creates a new table using an old one as a template
 * ```select * from [table name];``` retrieves all data from a table
-* ```drop * from [table name];``` removes all data from a table
+* ```truncate [table name];``` removes all data from a table
 * ```exit;``` exits interactive access
 
 Database Configuration:
