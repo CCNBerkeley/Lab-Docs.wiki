@@ -5,8 +5,11 @@ Command aliases and function definitions can be put in the bashrc profile (see t
 * ```cl``` is one such function, which executes cd, clear, and ls. (use like cd)
 
 ### MySQL
-General Use:
+Starting and checking the server:
 * ```mysql.server start``` will start the server from the terminal.
+* ```mysql.server status``` shows the status of the mysql server
+
+Server login and interactive use:
 * ```mysql -u [username] -p``` allows for interactive server access and prompts for a password
 * ```show databases;``` lists databases when interacting with the mysql server
 * ```use [database name];``` selects a database to access
