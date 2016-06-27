@@ -19,6 +19,6 @@ pip install psutil==2.2.1```
 
 ### MySQL Configuration Notes:
 * ccnberkeley currently has "superuser" privileges. 
-   * Will should really flush privileges and allow database-specific privileges.
+   * We should really flush privileges and allow database-specific privileges.
 * Anonymous users currently allowed
 * Remote root login is allowed
